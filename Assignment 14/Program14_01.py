@@ -3,7 +3,7 @@ def main():
 
     Square = lambda No : No*No
 
-    print("Cube of Number is :",Square(No))
+    print("Square of Number is :",Square(No))
 
 if __name__ == "__main__":
     main()
