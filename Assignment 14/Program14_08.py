@@ -5,3 +5,6 @@ def main():
     Add = lambda A,B : A+B
 
     print("Additions of two number is :",Add(No1,No2))
+
+if __name__ == "__main__":
+    main()
